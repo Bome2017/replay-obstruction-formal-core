@@ -1,0 +1,33 @@
+name = "replay_obstruction_formal_core"
+version = "0.1.0"
+defaultTargets = [
+  "ReplayCore",
+  "StrongReplay",
+  "ObservationObstruction",
+  "UniversalBarrier",
+  "Examples",
+  "AxiomCheck"
+]
+
+[[lean_lib]]
+name = "ReplayCore"
+
+[[lean_lib]]
+name = "StrongReplay"
+
+[[lean_lib]]
+name = "ObservationObstruction"
+
+[[lean_lib]]
+name = "UniversalBarrier"
+
+[[lean_lib]]
+name = "Examples"
+
+[[lean_lib]]
+name = "AxiomCheck"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0-rc2"

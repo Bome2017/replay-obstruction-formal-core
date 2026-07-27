@@ -1,0 +1,110 @@
+{
+  "schema": "replay-obstruction-release-receipt/v1",
+  "package": "replay_obstruction_formal_core",
+  "version": "0.1.0",
+  "author_and_rights_holder": "Sanjit Singh Mehat",
+  "validation_date": "2026-07-27",
+  "toolchain": {
+    "lean": "4.30.0-rc2",
+    "lean_commit": "3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc",
+    "lake": "5.0.0-src+3dc1a08"
+  },
+  "clean_build": {
+    "start_epoch": 1785177304,
+    "pre_build_artifact_count": 0,
+    "mathlib_binary_cache_used": false,
+    "warning_as_error": true,
+    "exit_code": 0,
+    "jobs": 514
+  },
+  "release_gate": {
+    "exit_code": 0,
+    "jobs_after_clean_build": 520,
+    "result": "PASS"
+  },
+  "lean_source_sha256": {
+    "AxiomCheck.lean": "83d30c041b103143ef7524650dbfbccce47bf460f77d25f85d26c215d5694d90",
+    "Examples.lean": "b7b063fababf915851a4e8c1629fcd93448c478ec42066e46c0a4655fe3e5289",
+    "ObservationObstruction.lean": "87db3d0537f9d17ce0caa3b1a08b2d93fa88705cf4cd5d82c4d592074a0a689d",
+    "ReplayCore.lean": "7335d928ea286415d12d7a48fb763bc8302864c9455019e90c22a274995da54f",
+    "StrongReplay.lean": "44de63c668cab0aa6ed6e0ed16cfbea637c2785bc177870efc6ce610374d886e",
+    "UniversalBarrier.lean": "49febb7c26151c2ed82ac67acb34ff7f3803c0d7fa77d8c08e231ae5f511e5a2"
+  },
+  "observed_olean": {
+    "ReplayCore.olean": {
+      "mtime_epoch": 1785177417,
+      "sha256": "e05555a57e5f098790b4df5016b274fc712c285b9f99d5d91c50e1c5be22877d"
+    },
+    "StrongReplay.olean": {
+      "mtime_epoch": 1785177419,
+      "sha256": "0d39f93b64eeb63f6fe444ebfb64a124261ca1d5e57dec8bd67ca98e35079b1c"
+    },
+    "ObservationObstruction.olean": {
+      "mtime_epoch": 1785177419,
+      "sha256": "5895cfb6a6030a9a8a80a485f4b0902f6b8eb2dfd9898aaddfc7f4dbcd94af45"
+    },
+    "UniversalBarrier.olean": {
+      "mtime_epoch": 1785177419,
+      "sha256": "1d215a275a42836a5ea9952369ab4e401714a87703967e34631801a4c504eb4c"
+    },
+    "Examples.olean": {
+      "mtime_epoch": 1785177421,
+      "sha256": "71ca7488eccb02845922bd34bd65b86772f0acab8345015452d1f48d426ffb30"
+    },
+    "AxiomCheck.olean": {
+      "mtime_epoch": 1785177423,
+      "sha256": "34cec707456a00495c72767ebff80d957d7da61c92fe9c3dfab0a02188b90ad4"
+    }
+  },
+  "axioms": {
+    "ReplayObstruction.observation_mismatch_prevents_step_relation": [],
+    "ReplayObstruction.initially_covered_bisimulation_relates_every_trace_position": [],
+    "ReplayObstruction.initially_covered_bisimulation_has_full_prefix_depth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ReplayObstruction.validated_prefix_depth_gap_refutes_initially_covered_bisimulation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ReplayObstruction.prefix_depth_gap_refutes_initially_covered_bisimulation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ReplayObstruction.strong_replay_implies_initially_covered_bisimulation": [],
+    "ReplayObstruction.strong_replay_language_included_in_initially_covered_bisimulation": [],
+    "ReplayObstruction.no_matching_observation_successor_refutes_initially_covered_bisimulation": [
+      "propext"
+    ],
+    "ReplayObstruction.validated_no_matching_observation_successor_refutes_initially_covered_bisimulation": [
+      "propext"
+    ],
+    "ReplayObstruction.unmatched_initial_state_yields_depth_one_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ReplayObstruction.Examples.toy_trace_has_no_initially_covered_bisimulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReplayObstruction.Examples.toy_initial_is_unmatched": [
+      "propext"
+    ],
+    "ReplayObstruction.Examples.toy_prefix_depth_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unexpected_axioms": [],
+  "runtime_correspondence_claimed": false
+}
